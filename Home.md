@@ -2,7 +2,7 @@ The MonoGame.Ruge Deploy Tool will make your life easier, but it does require a 
 
 **Please read these instructions carefully**; otherwise things may not work as expected.
 
-# Setting Up Your Project
+# Step 1 - Setting Up Your Project
 
 For this tutorial, we will use the **Ruge.DeployTest** project in the **Example\Source** folder.
 
