@@ -23,3 +23,10 @@ Here is where you set up your project's metadata.  These are the following secti
 **Product:** It's very important to set this to your Namespace name.  Don't include spaces or it will break.  Visual Studio should set this automatically by default, so you probably won't have to change anything.
 
 **File Version:** This is where the magic happens.  Set the File Version to the version of your product.  This is used by Deploy Tool to determine what to name your files.  Whenever you get ready to release a new build, get in the habit of updating this field prior to using Deploy Tool, and Deploy Tool will automatically parse this field for you.
+
+# Step 2 - Setting Up Deploy Tool
+
+First, download and run the setup installer (todo: hyperlink once it's synced)
+
+This will create an icon in your start menu and associate the .dt file extension with Deploy Tool in Windows Explorer.  This will also copy the lib folder to your %appdata% directory.  These are annoyances that you'd have to do manually if you built from source, so for the sake of these tutorials we're going to assume you used the installer.
+
