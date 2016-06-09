@@ -26,7 +26,7 @@ Here is where you set up your project's metadata.  These are the following secti
 
 # Step 2 - Setting Up Deploy Tool
 
-First, download and run the setup installer (todo: hyperlink once it's synced)
+**[Download and run](https://github.com/MetaSmug/MonoGame.Ruge.DeployTool/blob/master/Setup/Ruge%20Deploy%20Tool.Setup.exe)** the setup installer.
 
 This will create an icon in your start menu and associate the .dt file extension with Deploy Tool in Windows Explorer.  This will also copy the lib folder to your %appdata% directory.  These are annoyances that you'd have to do manually if you built from source, so for the sake of these tutorials we're going to assume you used the installer.
 
