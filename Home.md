@@ -4,7 +4,7 @@ The MonoGame.Ruge Deploy Tool will make your life easier, but it does require a 
 
 # Setting Up Your Project
 
-For this tutorial, we will use the Ruge.DeployTest project in the Example\Source folder.
+For this tutorial, we will use the **Ruge.DeployTest** project in the **Example\Source** folder.
 
 Open your project in Visual Studio.  Right-Click on the project and choose Properties.  You should see this:
 
